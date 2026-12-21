@@ -10,8 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-Cur2aIq-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BQQvCia0.css">
+    <script type="module" crossorigin src="./assets/index-B_GucVNB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DbyM6GU7.css">
   </head>
   <body>
     <div id="app">
@@ -93,22 +93,23 @@
           <button id="btn-resume-play" class="ipose-btn resume-btn">Back to Freefall [V]</button>
         </div>
 
-        <!-- Bottom Center Reticle + [SPACE] DIVE -->
-        <div id="dive-hud" class="hud-bottom-center">
-          <svg class="reticle" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
-            <path d="M10 22 V10 H22 M42 10 H54 V22 M54 42 V54 H42 M22 54 H10 V42" fill="none" stroke="currentColor" stroke-width="2.5" />
-            <circle cx="32" cy="32" r="14" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.75" />
-            <circle cx="32" cy="32" r="2.2" fill="currentColor" />
-            <line x1="32" y1="12" x2="32" y2="20" stroke="currentColor" stroke-width="1.8" />
-            <line x1="32" y1="44" x2="32" y2="52" stroke="currentColor" stroke-width="1.8" />
-            <line x1="12" y1="32" x2="20" y2="32" stroke="currentColor" stroke-width="1.8" />
-            <line x1="44" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="1.8" />
-          </svg>
-          <div class="dive-actions">
-            <div class="dive-prompt">[SPACE] DIVE</div>
-            <button id="btn-dash" class="dash-btn" title="Thruster Air-Dash">[SHIFT] DASH</button>
-          </div>
-          <div class="steer-hint">Fly through Gold Rings · Dive through Crystals &amp; Updrafts · SHIFT to Air-Dash</div>
+        <!-- Bottom Compact Action Icons (Mobile & Desktop Friendly) -->
+        <div id="dive-hud" class="action-dock">
+          <button id="btn-dive" class="action-icon-btn dive-btn" title="Hold [SPACE] or press & hold to Dive">
+            <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+              <path d="M8 9 L16 17 L24 9 M8 17 L16 25 L24 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="action-tag">DIVE</span>
+            <span class="action-key">SPACE</span>
+          </button>
+
+          <button id="btn-dash" class="action-icon-btn dash-icon-btn" title="Press [SHIFT] or tap to Air-Dash">
+            <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+              <path d="M18 4 L8 17 H15 L13 28 L24 14 H17 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+            </svg>
+            <span class="action-tag">DASH</span>
+            <span class="action-key">SHIFT</span>
+          </button>
         </div>
       </div>
 
