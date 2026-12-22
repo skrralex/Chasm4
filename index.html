@@ -10,12 +10,13 @@
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-B_GucVNB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DbyM6GU7.css">
+    <script type="module" crossorigin src="./assets/index-k6a6c4wr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-0w4NBuCo.css">
   </head>
   <body>
     <div id="app">
       <canvas id="game-canvas"></canvas>
+      <div id="heat-vignette" class="heat-vignette"></div>
 
       <!-- Minimalist Diegetic HUD matching Chasm Inspiration Picture 1 -->
       <div id="hud" class="hud">
@@ -46,6 +47,11 @@
             <div class="bar-group">
               <span class="bar-label">DASH</span>
               <div class="dash-track"><div id="dash-fill" class="dash-fill"></div></div>
+            </div>
+            <div class="bar-group">
+              <span class="bar-label">TEMP</span>
+              <div class="heat-track"><div id="heat-fill" class="heat-fill"></div></div>
+              <span id="temp-val" class="temp-val">28°C</span>
             </div>
           </div>
           <div id="graze-banner" class="graze-banner">NEAR MISS +100</div>
